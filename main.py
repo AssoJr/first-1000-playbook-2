@@ -6,12 +6,15 @@ The playbook itself lives in entry.txt so it can be read and reused directly.
 """
 from pathlib import Path
 
-ENTRY = Path(__file__).with_name("entry.txt").read_text(encoding="utf-8")
+ENTRY = Path(__file__).with_name("entry.txt").read_text(encoding="utf-8-sig")
+GATE_MIN, GATE_MAX = 1, 900
 
 
 def main() -> None:
     text = ENTRY.strip() + "\n"
-    assert 1 <= len(text) <= 900, f"entry is {len(text)} chars, gate is 1-900"
+    assert GATE_MIN <= len(text) <= GATE_MAX, (
+        f"entry is {len(text)} chars, gate is {GATE_MIN}-{GATE_MAX}"
+    )
     out = Path("/output/entry.txt")
     try:
         out.parent.mkdir(parents=True, exist_ok=True)
