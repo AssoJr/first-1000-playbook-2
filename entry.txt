@@ -1,0 +1,4 @@
+Start today: one trade, one city (plumbers). Day 1 your agent scrapes Google Maps for 300 firms rated 4.5+ with no website or online booking, builds each a free demo booking page: name, reviews, quote form. Cost $0, free tiers.
+Days 2-4: agent writes a personal 3-line pitch per firm, sends 100/day by email + Instagram DM with their demo: "Built this for you. $250 puts it live on your domain; pay when it takes your first booking." You take calls; agent drafts replies and follow-ups.
+Math, failures included: 300 demos, 5% reply = 15 talks, 4 close at $250 = $1,000. Half that rate still works: 2 close, day-5 follow-ups to non-repliers land 2 more.
+Days 5-7: agent ships the 4 sites, connects Stripe links so money lands same day (minus ~3% fees, covered by one $49/mo hosting upsell), adds review-request texts so clients see value fast and refer others.
