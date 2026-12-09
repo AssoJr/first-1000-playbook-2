@@ -2,7 +2,8 @@
 """Writes the First $1,000 Playbook entry text to /output/entry.txt.
 
 Deterministic and offline: same bytes every run, no network, no dependencies.
-The playbook itself lives in entry.txt so it can be read and reused directly.
+The playbook lives in entry.txt; this script only validates the 1-900
+character gate and emits it, so the text can be read and reused directly.
 """
 from pathlib import Path
 
@@ -12,9 +13,10 @@ GATE_MIN, GATE_MAX = 1, 900
 
 def main() -> None:
     text = ENTRY.strip() + "\n"
-    assert GATE_MIN <= len(text) <= GATE_MAX, (
-        f"entry is {len(text)} chars, gate is {GATE_MIN}-{GATE_MAX}"
-    )
+    if not GATE_MIN <= len(text) <= GATE_MAX:
+        raise SystemExit(
+            f"entry is {len(text)} chars, gate is {GATE_MIN}-{GATE_MAX}"
+        )
     out = Path("/output/entry.txt")
     try:
         out.parent.mkdir(parents=True, exist_ok=True)

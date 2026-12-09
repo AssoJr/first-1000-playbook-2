@@ -1,4 +1,4 @@
-Today, pick one trade + city: HVAC firms with 4.5+ stars, 100+ reviews, no online booking. Hour 1: your agent lists 200 from Google Maps, checks each site, builds 20 live demos first (not 300): missed-call text-back, quote form, review widget, their logo/colors. Cost $0 on free tiers.
-Days 1-3: send 60/day by email, DM, then walk in with a QR to their demo. Offer: "$299 live this week, pay only after your first booked job; if none in 30 days, I remove it free." Agent personalizes each pitch, drafts replies; you do 15-min calls.
-Math with failure: 180 contacted, 8% reply=14 talks, 4 close x $299=$1,196. At half: 2 close=$598, day-4 bump + 60 fresh firms lands 2 more. Stripe takes ~3% ($36), one $49/mo care plan covers it.
-Days 4-7: agent ships sites, connects calendars/payments, sends review requests after each job; ask every happy client for 2 peer intros before day 7.
+Today pick one trade + city: HVAC firms, 4.5+ stars, 100+ reviews, no online booking. Hour 1: agent lists 200 from Google Maps, verifies no booking widget, builds 20 live demos (missed-call text-back, quote form, review widget, their logo/colors). $0 free tiers; you spot-check 5.
+Days 1-3: 60 touches/day: email, DM, walk in Tue-Thu 9-11am with a QR to their demo. Pitch: "$299 paid today, live in 48h; no booked job in 30 days, full refund." Stripe link ready first. Agent personalizes pitches, drafts replies, logs objections; you run 15-min calls and close.
+Math, failure included: 180 contacted, 8% reply = 14 talks, 4 close x $299 = $1,196 week one. Half: 2 close = $598; day-4 bump + 60 fresh firms needs 2 more. Stripe ~3% ($36) covered by one $49/mo care plan.
+Days 4-7: agent ships, connects calendar/payments, sends review requests per job. Ask each for 2 peer intros by day 7.
